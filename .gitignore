@@ -1,1 +1,35 @@
+```
+# Dependencies
+node_modules/
 
+# Build outputs
+dist/
+build/
+*.js
+*.js.map
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Expo/Snack specific
+.expo/
+.expo-shared/
+web-build/
+```
